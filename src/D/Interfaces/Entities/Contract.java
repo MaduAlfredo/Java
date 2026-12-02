@@ -32,6 +32,7 @@ public class Contract {
     public List<Installment> getInstallments() {
         return installments;
     }
+
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder();
